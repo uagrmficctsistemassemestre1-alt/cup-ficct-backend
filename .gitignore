@@ -1,0 +1,22 @@
+# Dependencias (las genera composer) / Dependencies (composer-generated)
+/vendor
+
+# Entorno y secretos / Environment & secrets
+.env
+.env.production
+
+# Tests
+/.phpunit.cache
+.phpunit.result.cache
+
+# IDE / editores
+/.idea
+/.vscode
+
+# Sistema operativo / OS
+.DS_Store
+Thumbs.db
+
+# Contexto para el desarrollo
+ROADMAP.md
+USE_CASES.md
